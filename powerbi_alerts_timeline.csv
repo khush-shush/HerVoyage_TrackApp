@@ -1,0 +1,184 @@
+event_id,trip_id,alert_time,alert_reason,alert_sent_to,resolved,city,destination,trip_status
+139,375,2026-01-03 01:21:07,voice_auth_failure,emergency_contact,0,Bengaluru,Hyderabad,abandoned
+113,299,none,stagnation,authorities,1,Hyderabad,Delhi,alert_triggered
+151,410,none,stagnation,emergency_contact,0,Hyderabad,Chennai,abandoned
+42,121,none,deviation,emergency_contact,0,Hyderabad,Mumbai,abandoned
+78,211,none,deviation,both,1,Chennai,Hyderabad,alert_triggered
+165,457,2026-01-07 02:02:05,failed_verification,both,1,Bengaluru,Delhi,alert_triggered
+99,264,none,deviation,both,1,Hyderabad,Mumbai,alert_triggered
+41,117,none,deviation,emergency_contact,1,Chennai,Hyderabad,alert_triggered
+65,182,none,deviation,both,1,Hyderabad,Chennai,alert_triggered
+6,17,2026-01-08 03:46:26,failed_verification,both,0,Mumbai,Hyderabad,abandoned
+57,167,none,stagnation,emergency_contact,0,Mumbai,Delhi,abandoned
+33,95,2026-01-10 11:15:34,failed_verification,authorities,1,Bengaluru,Mumbai,alert_triggered
+79,214,none,stagnation,emergency_contact,1,Bengaluru,Mumbai,alert_triggered
+136,365,2026-01-12 02:54:26,failed_verification,emergency_contact,1,Chennai,Mumbai,alert_triggered
+28,84,2026-01-14 02:54:35,voice_auth_failure,both,1,Bengaluru,Chennai,alert_triggered
+118,308,none,deviation,emergency_contact,1,Delhi,Hyderabad,alert_triggered
+69,194,none,stagnation,both,1,Hyderabad,Delhi,alert_triggered
+124,330,2026-01-14 09:51:54,failed_verification,both,1,Delhi,Hyderabad,alert_triggered
+86,234,none,deviation,authorities,1,Mumbai,Bengaluru,alert_triggered
+174,481,none,stagnation,authorities,1,Chennai,Hyderabad,alert_triggered
+82,222,none,stagnation,emergency_contact,1,Chennai,Bengaluru,alert_triggered
+14,52,none,stagnation,both,1,Bengaluru,Chennai,alert_triggered
+128,347,none,stagnation,both,1,Bengaluru,Mumbai,alert_triggered
+48,141,none,deviation,both,1,Delhi,Hyderabad,alert_triggered
+159,435,none,deviation,both,1,Bengaluru,Mumbai,alert_triggered
+120,312,none,deviation,emergency_contact,1,Bengaluru,Delhi,alert_triggered
+76,208,none,deviation,both,1,Bengaluru,Delhi,alert_triggered
+66,184,none,stagnation,both,1,Hyderabad,Chennai,alert_triggered
+15,55,2026-01-21 21:01:52,failed_verification,both,1,Delhi,Hyderabad,alert_triggered
+122,325,none,deviation,authorities,1,Bengaluru,Delhi,alert_triggered
+61,174,none,stagnation,both,1,Mumbai,Delhi,alert_triggered
+74,206,none,deviation,authorities,0,Chennai,Mumbai,abandoned
+36,100,2026-01-23 12:51:14,failed_verification,both,1,Hyderabad,Chennai,alert_triggered
+29,87,none,stagnation,authorities,1,Chennai,Hyderabad,alert_triggered
+3,6,2026-01-24 03:22:46,failed_verification,both,0,Bengaluru,Delhi,abandoned
+155,424,2026-01-24 06:12:34,voice_auth_failure,both,1,Delhi,Bengaluru,alert_triggered
+156,427,none,deviation,emergency_contact,1,Chennai,Mumbai,alert_triggered
+153,421,none,stagnation,authorities,1,Hyderabad,Bengaluru,alert_triggered
+83,229,2026-01-28 01:51:55,failed_verification,authorities,0,Chennai,Hyderabad,abandoned
+72,199,none,stagnation,both,1,Chennai,Delhi,alert_triggered
+85,233,none,stagnation,both,0,Chennai,Hyderabad,abandoned
+91,244,none,stagnation,both,1,Bengaluru,Chennai,alert_triggered
+103,271,none,deviation,authorities,1,Chennai,Hyderabad,alert_triggered
+8,21,none,stagnation,both,1,Bengaluru,Chennai,alert_triggered
+23,72,none,stagnation,both,1,Hyderabad,Delhi,alert_triggered
+97,262,2026-02-01 23:10:49,failed_verification,both,0,Bengaluru,Hyderabad,abandoned
+56,166,2026-02-02 14:02:50,failed_verification,emergency_contact,1,Chennai,Delhi,alert_triggered
+126,342,none,deviation,both,1,Mumbai,Hyderabad,alert_triggered
+7,18,none,stagnation,emergency_contact,1,Hyderabad,Mumbai,alert_triggered
+152,419,none,deviation,both,1,Chennai,Hyderabad,alert_triggered
+64,180,none,stagnation,emergency_contact,1,Bengaluru,Mumbai,alert_triggered
+4,7,2026-02-05 13:00:02,failed_verification,emergency_contact,0,Chennai,Mumbai,abandoned
+127,343,none,stagnation,both,1,Chennai,Bengaluru,alert_triggered
+142,380,2026-02-07 11:03:39,failed_verification,both,1,Hyderabad,Delhi,alert_triggered
+106,279,none,stagnation,emergency_contact,1,Bengaluru,Hyderabad,alert_triggered
+68,189,none,stagnation,both,1,Delhi,Bengaluru,alert_triggered
+40,108,2026-02-10 00:13:50,stagnation,emergency_contact,1,Bengaluru,Chennai,alert_triggered
+58,168,2026-02-10 16:33:54,voice_auth_failure,both,1,Bengaluru,Delhi,alert_triggered
+18,63,2026-02-11 07:43:34,failed_verification,both,1,Mumbai,Hyderabad,alert_triggered
+37,101,none,stagnation,both,1,Chennai,Bengaluru,alert_triggered
+39,105,2026-02-12 18:48:46,voice_auth_failure,both,1,Mumbai,Bengaluru,alert_triggered
+50,154,none,stagnation,both,1,Bengaluru,Hyderabad,alert_triggered
+163,455,none,stagnation,both,0,Hyderabad,Chennai,abandoned
+52,159,none,stagnation,authorities,1,Bengaluru,Delhi,alert_triggered
+138,371,none,deviation,emergency_contact,0,Delhi,Chennai,abandoned
+166,458,none,stagnation,both,1,Hyderabad,Delhi,alert_triggered
+135,364,none,deviation,both,0,Mumbai,Bengaluru,abandoned
+111,292,2026-02-14 09:54:00,failed_verification,emergency_contact,1,Bengaluru,Hyderabad,alert_triggered
+90,242,none,deviation,both,1,Bengaluru,Delhi,alert_triggered
+175,482,none,stagnation,emergency_contact,1,Bengaluru,Mumbai,alert_triggered
+35,97,none,stagnation,emergency_contact,1,Delhi,Hyderabad,alert_triggered
+70,196,none,stagnation,emergency_contact,1,Delhi,Mumbai,alert_triggered
+119,311,none,deviation,emergency_contact,1,Hyderabad,Delhi,alert_triggered
+110,291,none,deviation,emergency_contact,1,Mumbai,Chennai,alert_triggered
+178,491,none,deviation,emergency_contact,1,Chennai,Delhi,alert_triggered
+43,125,none,stagnation,both,0,Hyderabad,Mumbai,abandoned
+183,499,2026-02-18 06:24:18,voice_auth_failure,both,1,Bengaluru,Chennai,alert_triggered
+38,104,none,deviation,both,0,Hyderabad,Delhi,abandoned
+2,5,none,deviation,both,1,Bengaluru,Hyderabad,alert_triggered
+162,450,none,stagnation,both,1,Delhi,Bengaluru,alert_triggered
+88,238,none,deviation,emergency_contact,1,Delhi,Hyderabad,alert_triggered
+101,269,2026-02-20 15:19:17,failed_verification,both,0,Mumbai,Delhi,abandoned
+44,126,none,stagnation,emergency_contact,0,Chennai,Delhi,abandoned
+60,171,none,deviation,authorities,1,Bengaluru,Delhi,alert_triggered
+132,352,none,stagnation,authorities,1,Chennai,Hyderabad,alert_triggered
+67,186,none,stagnation,authorities,1,Hyderabad,Chennai,alert_triggered
+130,350,2026-02-24 10:04:36,failed_verification,authorities,0,Hyderabad,Bengaluru,abandoned
+179,493,none,stagnation,both,1,Mumbai,Chennai,alert_triggered
+168,467,none,deviation,emergency_contact,0,Chennai,Bengaluru,abandoned
+12,47,none,deviation,authorities,1,Mumbai,Hyderabad,alert_triggered
+17,60,none,deviation,authorities,0,Delhi,Mumbai,abandoned
+71,198,none,stagnation,both,1,Hyderabad,Bengaluru,alert_triggered
+169,470,2026-02-28 19:18:20,voice_auth_failure,both,1,Chennai,Bengaluru,alert_triggered
+173,480,2026-03-01 05:08:20,voice_auth_failure,both,0,Mumbai,Chennai,abandoned
+161,437,none,deviation,authorities,1,Delhi,Bengaluru,alert_triggered
+95,254,2026-03-03 13:21:28,voice_auth_failure,authorities,0,Mumbai,Bengaluru,abandoned
+104,272,none,deviation,both,1,Delhi,Hyderabad,alert_triggered
+98,263,none,deviation,both,1,Bengaluru,Chennai,alert_triggered
+121,316,none,stagnation,both,1,Bengaluru,Chennai,alert_triggered
+181,495,none,deviation,emergency_contact,1,Mumbai,Bengaluru,alert_triggered
+116,304,none,stagnation,both,1,Delhi,Chennai,alert_triggered
+24,74,none,stagnation,both,1,Delhi,Bengaluru,alert_triggered
+180,494,none,deviation,authorities,1,Delhi,Chennai,alert_triggered
+10,34,2026-03-08 03:59:44,voice_auth_failure,both,1,Hyderabad,Chennai,alert_triggered
+51,155,none,stagnation,authorities,1,Mumbai,Delhi,alert_triggered
+77,209,none,deviation,both,1,Hyderabad,Mumbai,alert_triggered
+49,143,none,stagnation,both,1,Chennai,Delhi,alert_triggered
+157,428,none,stagnation,emergency_contact,1,Delhi,Bengaluru,alert_triggered
+154,422,none,stagnation,emergency_contact,1,Hyderabad,Delhi,alert_triggered
+140,376,none,deviation,both,1,Hyderabad,Chennai,alert_triggered
+81,219,2026-03-12 20:58:41,voice_auth_failure,both,0,Mumbai,Chennai,abandoned
+164,456,none,stagnation,emergency_contact,1,Bengaluru,Delhi,alert_triggered
+141,378,none,stagnation,emergency_contact,1,Bengaluru,Delhi,alert_triggered
+150,403,none,stagnation,both,1,Mumbai,Hyderabad,alert_triggered
+1,2,none,stagnation,both,1,Delhi,Hyderabad,alert_triggered
+133,358,2026-03-14 21:49:03,voice_auth_failure,both,1,Delhi,Chennai,alert_triggered
+129,349,none,stagnation,emergency_contact,0,Bengaluru,Delhi,abandoned
+27,83,none,stagnation,both,0,Delhi,Mumbai,abandoned
+5,14,none,stagnation,both,1,Delhi,Bengaluru,alert_triggered
+123,327,none,stagnation,emergency_contact,0,Delhi,Mumbai,abandoned
+105,278,none,stagnation,emergency_contact,1,Delhi,Hyderabad,alert_triggered
+177,489,2026-03-19 07:31:23,voice_auth_failure,emergency_contact,1,Delhi,Bengaluru,alert_triggered
+92,245,2026-03-20 09:07:55,failed_verification,both,1,Hyderabad,Bengaluru,alert_triggered
+112,293,2026-03-21 01:57:48,failed_verification,emergency_contact,1,Hyderabad,Chennai,alert_triggered
+149,402,none,stagnation,both,1,Chennai,Mumbai,alert_triggered
+145,390,none,stagnation,emergency_contact,1,Chennai,Mumbai,alert_triggered
+143,388,2026-03-22 13:45:43,voice_auth_failure,both,1,Delhi,Mumbai,alert_triggered
+73,202,2026-03-22 14:32:43,failed_verification,authorities,1,Chennai,Mumbai,alert_triggered
+146,394,2026-03-23 02:52:23,failed_verification,emergency_contact,0,Chennai,Hyderabad,abandoned
+22,71,none,deviation,emergency_contact,0,Chennai,Delhi,abandoned
+19,64,none,stagnation,both,1,Delhi,Chennai,alert_triggered
+87,237,none,deviation,emergency_contact,1,Hyderabad,Bengaluru,alert_triggered
+94,252,none,deviation,authorities,1,Chennai,Hyderabad,alert_triggered
+134,362,none,deviation,emergency_contact,1,Chennai,Delhi,alert_triggered
+158,430,none,stagnation,emergency_contact,0,Bengaluru,Delhi,abandoned
+176,483,none,stagnation,authorities,1,Delhi,Chennai,alert_triggered
+109,287,none,stagnation,both,1,Delhi,Bengaluru,alert_triggered
+117,306,2026-03-28 22:06:57,voice_auth_failure,authorities,0,Hyderabad,Delhi,abandoned
+16,58,none,deviation,authorities,1,Mumbai,Hyderabad,alert_triggered
+148,399,none,stagnation,emergency_contact,1,Bengaluru,Delhi,alert_triggered
+131,351,none,deviation,both,1,Mumbai,Hyderabad,alert_triggered
+108,285,none,deviation,emergency_contact,1,Hyderabad,Bengaluru,alert_triggered
+63,179,none,deviation,both,1,Hyderabad,Delhi,alert_triggered
+62,178,none,deviation,emergency_contact,1,Delhi,Bengaluru,alert_triggered
+93,249,none,stagnation,both,1,Delhi,Mumbai,alert_triggered
+25,76,none,deviation,both,1,Chennai,Delhi,alert_triggered
+9,31,2026-04-02 12:31:03,voice_auth_failure,both,1,Chennai,Hyderabad,alert_triggered
+125,337,none,deviation,both,1,Delhi,Chennai,alert_triggered
+13,50,none,stagnation,both,1,Hyderabad,Bengaluru,alert_triggered
+160,436,2026-04-04 11:56:57,voice_auth_failure,emergency_contact,1,Hyderabad,Bengaluru,alert_triggered
+147,395,none,stagnation,both,0,Bengaluru,Hyderabad,abandoned
+30,88,none,stagnation,emergency_contact,1,Bengaluru,Hyderabad,alert_triggered
+107,283,none,stagnation,emergency_contact,1,Chennai,Mumbai,alert_triggered
+96,259,2026-04-07 11:21:51,failed_verification,authorities,1,Bengaluru,Hyderabad,alert_triggered
+21,69,none,deviation,authorities,1,Hyderabad,Chennai,alert_triggered
+115,302,2026-04-07 20:29:36,failed_verification,emergency_contact,1,Bengaluru,Chennai,alert_triggered
+172,479,2026-04-09 11:26:18,voice_auth_failure,authorities,1,Delhi,Bengaluru,alert_triggered
+20,67,none,deviation,both,1,Hyderabad,Chennai,alert_triggered
+46,132,2026-04-11 04:36:16,failed_verification,both,1,Delhi,Bengaluru,alert_triggered
+80,217,none,stagnation,emergency_contact,1,Delhi,Chennai,alert_triggered
+31,90,none,stagnation,both,1,Mumbai,Hyderabad,alert_triggered
+89,239,none,deviation,emergency_contact,0,Chennai,Hyderabad,abandoned
+167,461,2026-04-15 22:53:27,failed_verification,authorities,1,Mumbai,Chennai,alert_triggered
+26,79,none,deviation,authorities,1,Delhi,Chennai,alert_triggered
+11,37,none,stagnation,emergency_contact,1,Mumbai,Delhi,alert_triggered
+54,163,2026-04-19 05:47:35,voice_auth_failure,emergency_contact,1,Bengaluru,Delhi,alert_triggered
+32,94,none,stagnation,both,1,Bengaluru,Mumbai,alert_triggered
+59,169,none,stagnation,both,1,Hyderabad,Mumbai,alert_triggered
+47,133,none,stagnation,both,1,Delhi,Chennai,alert_triggered
+102,270,none,deviation,both,1,Chennai,Delhi,alert_triggered
+170,472,2026-04-21 18:58:42,voice_auth_failure,emergency_contact,0,Hyderabad,Mumbai,abandoned
+75,207,2026-04-21 20:41:25,stagnation,authorities,1,Chennai,Delhi,alert_triggered
+53,162,none,stagnation,authorities,1,Mumbai,Delhi,alert_triggered
+144,389,none,stagnation,both,1,Delhi,Bengaluru,alert_triggered
+182,498,none,stagnation,emergency_contact,1,Delhi,Chennai,alert_triggered
+34,96,none,stagnation,both,1,Delhi,Hyderabad,alert_triggered
+45,129,none,stagnation,authorities,0,Hyderabad,Chennai,abandoned
+171,473,2026-04-26 11:46:55,voice_auth_failure,authorities,1,Mumbai,Bengaluru,alert_triggered
+100,268,none,deviation,both,1,Bengaluru,Delhi,alert_triggered
+114,301,2026-04-30 07:47:53,voice_auth_failure,both,0,Chennai,Hyderabad,abandoned
+55,164,none,stagnation,emergency_contact,1,Chennai,Bengaluru,alert_triggered
+84,231,none,stagnation,both,1,Chennai,Delhi,alert_triggered
+137,369,none,stagnation,both,1,Delhi,Chennai,alert_triggered

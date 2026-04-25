@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HerVoyage | AI Travel Safety Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">HV</span>
+        <span>HerVoyage</span>
+      </a>
+      <nav class="topnav" aria-label="Primary">
+        <a href="#platform">Platform</a>
+        <a href="#live-monitor">Live Monitor</a>
+        <a href="#analysis-console">Analysis</a>
+        <a href="#stack">Stack</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">AI Safety During Travel</p>
+          <h1>HerVoyage protects women and children when they cannot reach for their phone.</h1>
+          <p class="hero-text">
+            An end-to-end safety platform that tracks the journey live, checks for route drift, prompts secure
+            code-and-voice verification, and escalates automatically when the person is unresponsive or the device goes offline.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#live-monitor">Launch live workspace</a>
+            <a class="secondary-btn" href="#stack">See architecture</a>
+          </div>
+          <div class="hero-stats">
+            <article>
+              <strong>Live geolocation</strong>
+              <span>Continuous position updates plotted into a moving safety map</span>
+            </article>
+            <article>
+              <strong>Dual verification</strong>
+              <span>Safety code plus voice authentication for protected check-ins</span>
+            </article>
+            <article>
+              <strong>Automated escalation</strong>
+              <span>Emergency outreach when route, response, or phone state becomes unsafe</span>
+            </article>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="journey-card">
+            <p class="card-kicker">Journey Snapshot</p>
+            <h2>Protected trip in motion</h2>
+            <div class="journey-line" aria-hidden="true">
+              <span class="pulse-dot"></span>
+              <span class="journey-track"></span>
+              <span class="route-node active"></span>
+              <span class="route-node"></span>
+              <span class="route-node"></span>
+            </div>
+            <ul class="journey-list">
+              <li><span>Monitoring mode</span><strong>Real-time location watch</strong></li>
+              <li><span>Identity gate</span><strong>Code prompt plus passive voice check</strong></li>
+              <li><span>Fallback</span><strong>Alert with last trusted coordinates</strong></li>
+            </ul>
+          </div>
+
+          <div class="trust-strip">
+            <div>
+              <span>Built with</span>
+              <strong>Python + React</strong>
+            </div>
+            <div>
+              <span>Route logic</span>
+              <strong>Geopy + GraphHopper</strong>
+            </div>
+            <div>
+              <span>Alerting</span>
+              <strong>Twilio + SOS capture</strong>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="platform" class="section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">Core Platform</p>
+          <h2>A proactive safety workflow built for real journeys, not static screenshots.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Trip setup before travel</h3>
+            <p>Users define destination, emergency contacts, and check-in cadence so the system has a concrete travel context before movement begins.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Live path intelligence</h3>
+            <p>Position updates are monitored continuously and compared against expected movement so route deviation and long inactivity are detected early.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Identity-aware check-ins</h3>
+            <p>HerVoyage combines a safety code with voice verification to confirm wellbeing during the journey without depending only on manual actions.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Emergency-ready escalation</h3>
+            <p>When checks fail, voice matching breaks, or the device is unavailable, the platform can escalate with the last known position and contextual trip details.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="live-monitor" class="monitor-section">
+        <div class="section-heading">
+          <p class="eyebrow">Live Monitor</p>
+          <h2>Set up the journey, start the trip, and manage live safety checks from one frontend.</h2>
+        </div>
+
+        <div class="workspace-layout">
+          <form id="trip-form" class="trip-panel">
+            <div class="panel-heading">
+              <p class="card-kicker">Before Journey</p>
+              <h3>Trip activation</h3>
+            </div>
+
+            <label class="field">
+              <span>Traveler name</span>
+              <input id="traveler-name" type="text" value="Aarohi" placeholder="Enter traveler name">
+            </label>
+
+            <label class="field">
+              <span>Destination</span>
+              <input id="destination" type="text" value="Netaji Subhas Chandra Bose Airport" placeholder="Enter destination">
+            </label>
+
+            <label class="field">
+              <span>Emergency contacts</span>
+              <input id="emergency-contacts" type="text" value="Mom, Local Guardian, Police Helpline" placeholder="Enter emergency contacts">
+            </label>
+
+            <label class="field">
+              <span>Check-in interval</span>
+              <select id="checkin-interval">
+                <option value="1">Every 1 minute</option>
+                <option value="2">Every 2 minutes</option>
+                <option value="5">Every 5 minutes</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Safety check code</span>
+              <input id="setup-safety-code" type="password" placeholder="Create journey verification code">
+            </label>
+
+            <label class="field">
+              <span>Stop trip code</span>
+              <input id="setup-stop-code" type="password" placeholder="Create secure stop code">
+            </label>
+
+            <div class="control-actions compact-actions">
+              <button id="enroll-voice-btn" type="button" class="secondary-btn">Enroll voice before trip</button>
+            </div>
+            <p id="enroll-status" class="inline-note">Voice enrollment not completed yet.</p>
+            <p id="enroll-count" class="inline-note">Enrollment samples captured: 0</p>
+
+            <div class="monitor-divider"></div>
+
+            <div class="panel-heading">
+              <p class="card-kicker">Journey Controls</p>
+              <h3>Trip actions</h3>
+            </div>
+
+            <div class="control-actions">
+              <button id="start-trip-btn" type="button" class="primary-btn">Start trip</button>
+              <button id="stop-trip-btn" type="button" class="secondary-btn">Stop trip</button>
+              <button id="start-tracking-btn" type="button" class="secondary-btn">Start live tracking</button>
+              <button id="simulate-btn" type="button" class="secondary-btn">Run demo route</button>
+            </div>
+
+            <p id="trip-status-note" class="inline-note">Trip not started yet. Create both codes, then start the trip.</p>
+
+            <div class="monitor-divider"></div>
+
+            <div class="panel-heading">
+              <p class="card-kicker">System Inputs</p>
+              <h3>Risk testing</h3>
+            </div>
+
+            <label class="field">
+              <span>Journey state</span>
+              <select id="journey-state">
+                <option value="on-route">On route</option>
+                <option value="route-deviation">Route deviation detected</option>
+                <option value="stationary">Stationary beyond threshold</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Safety code status</span>
+              <select id="code-status">
+                <option value="valid">Correct code entered</option>
+                <option value="invalid">Incorrect code</option>
+                <option value="missed">No response</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Voice authentication</span>
+              <select id="voice-status">
+                <option value="verified">Voice verified</option>
+                <option value="failed">Voice mismatch</option>
+                <option value="unavailable">No sample captured</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Phone availability</span>
+              <select id="phone-status">
+                <option value="online">Phone online</option>
+                <option value="offline">Phone switched off</option>
+              </select>
+            </label>
+
+            <div class="control-actions compact-actions">
+              <button type="submit" class="secondary-btn">Update monitor state</button>
+              <button id="alarm-btn" type="button" class="secondary-btn">Preview alarm</button>
+            </div>
+          </form>
+
+          <div class="workspace-main">
+            <div class="monitor-banner" id="risk-banner">
+              <span class="banner-label">System decision</span>
+              <strong id="risk-title">Monitoring safely</strong>
+              <p id="risk-copy">All signals are healthy. HerVoyage keeps the journey under watch and prepares the next timed verification.</p>
+            </div>
+
+            <div class="live-grid">
+              <article class="info-panel map-panel">
+                <div class="panel-heading panel-inline">
+                  <div>
+                    <p class="card-kicker">Dynamic Map</p>
+                    <h3>Live position viewport</h3>
+                  </div>
+                  <span id="map-mode" class="chip">Waiting for tracking</span>
+                </div>
+                <div class="map-stage">
+                  <svg id="route-map" viewBox="0 0 100 100" aria-label="Live journey map">
+                    <defs>
+                      <pattern id="map-grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="0.5"></path>
+                      </pattern>
+                    </defs>
+                    <rect x="0" y="0" width="100" height="100" fill="url(#map-grid)"></rect>
+                    <polyline id="planned-path" points="12,84 28,70 44,60 60,48 75,36 88,18"></polyline>
+                    <polyline id="user-trail" points=""></polyline>
+                    <g id="user-marker" transform="translate(12 84)">
+                      <circle class="marker-glow" cx="0" cy="0" r="4.5"></circle>
+                      <path class="marker-body" d="M0 -4.5 C2.5 -4.5 4.2 -2.7 4.2 -0.2 C4.2 3 -0.1 7.5 -0.1 7.5 C-0.1 7.5 -4.2 3 -4.2 -0.2 C-4.2 -2.7 -2.5 -4.5 0 -4.5Z"></path>
+                      <circle class="marker-core" cx="0" cy="-0.3" r="1.3"></circle>
+                    </g>
+                    <circle id="destination-dot" cx="88" cy="18" r="2.4"></circle>
+                  </svg>
+                  <div class="map-legend">
+                    <span><i class="legend planned"></i> Planned route</span>
+                    <span><i class="legend trail"></i> Live movement</span>
+                    <span><i class="legend current"></i> Your live marker</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="info-panel">
+                <div class="panel-heading">
+                  <p class="card-kicker">Tracking Status</p>
+                  <h3>Live telemetry</h3>
+                </div>
+                <div class="telemetry-grid">
+                  <div class="telemetry-card">
+                    <span>Traveler</span>
+                    <strong id="traveler-output">Aarohi</strong>
+                  </div>
+                  <div class="telemetry-card">
+                    <span>Destination</span>
+                    <strong id="destination-output">Netaji Subhas Chandra Bose Airport</strong>
+                  </div>
+                  <div class="telemetry-card">
+                    <span>Latitude</span>
+                    <strong id="latitude-output">--</strong>
+                  </div>
+                  <div class="telemetry-card">
+                    <span>Longitude</span>
+                    <strong id="longitude-output">--</strong>
+                  </div>
+                  <div class="telemetry-card">
+                    <span>Accuracy</span>
+                    <strong id="accuracy-output">Waiting for GPS</strong>
+                  </div>
+                  <div class="telemetry-card">
+                    <span>Last update</span>
+                    <strong id="updated-output">Not started</strong>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="journey-grid">
+              <article class="info-panel">
+                <div class="panel-heading">
+                  <p class="card-kicker">During Journey</p>
+                  <h3>Verification panel</h3>
+                </div>
+
+                <label class="field">
+                  <span>Enter safety code during check-in</span>
+                  <input id="journey-code-entry" type="password" placeholder="Enter safety code">
+                </label>
+
+                <label class="field">
+                  <span>Enter stop code to end trip</span>
+                  <input id="stop-code-entry" type="password" placeholder="Enter stop trip code">
+                </label>
+
+                <div class="control-actions compact-actions">
+                  <button id="submit-check-btn" type="button" class="primary-btn">Submit check-in</button>
+                  <button id="submit-stop-btn" type="button" class="secondary-btn">Confirm stop trip</button>
+                </div>
+
+                <p id="check-result" class="inline-note">Waiting for the trip to start.</p>
+              </article>
+
+              <article class="info-panel">
+                <div class="panel-heading">
+                  <p class="card-kicker">Voice Verification</p>
+                  <h3>Record voice sample</h3>
+                </div>
+
+                <div class="control-actions compact-actions">
+                  <button id="record-voice-btn" type="button" class="primary-btn">Start recording</button>
+                  <button id="stop-voice-btn" type="button" class="secondary-btn">Stop recording</button>
+                  <button id="verify-voice-btn" type="button" class="secondary-btn">Verify recorded voice</button>
+                </div>
+
+                <p id="voice-status-text" class="inline-note">No voice sample recorded yet.</p>
+                <audio id="voice-playback" controls class="voice-player"></audio>
+              </article>
+            </div>
+
+            <div class="journey-grid">
+              <article class="info-panel">
+                <div class="panel-heading">
+                  <p class="card-kicker">Emergency Alert</p>
+                  <h3>Twilio alert payload</h3>
+                </div>
+
+                <label class="field">
+                  <span>Twilio sender number</span>
+                  <input id="twilio-from" type="text" value="+12185155312">
+                </label>
+
+                <label class="field">
+                  <span>Emergency destination number</span>
+                  <input id="twilio-to" type="text" value="+918971754654">
+                </label>
+
+                <div class="control-actions compact-actions">
+                  <button id="prepare-alert-btn" type="button" class="primary-btn">Prepare alert</button>
+                  <button id="send-alert-btn" type="button" class="secondary-btn">Send real alert</button>
+                </div>
+
+                <p id="alert-preview" class="inline-note">Alert preview will use the same emergency wording and live coordinates from your notebook flow.</p>
+                <p id="backend-status" class="inline-note">Backend not contacted yet.</p>
+              </article>
+            </div>
+
+            <div class="status-grid">
+              <article class="status-card">
+                <span>Route intelligence</span>
+                <strong id="route-output">Verified route progress</strong>
+              </article>
+              <article class="status-card">
+                <span>Identity verification</span>
+                <strong id="identity-output">Code and voice both confirmed</strong>
+              </article>
+              <article class="status-card">
+                <span>Emergency action</span>
+                <strong id="action-output">Continue monitoring</strong>
+              </article>
+            </div>
+
+            <div class="lower-grid">
+              <article class="info-panel">
+                <div class="panel-heading">
+                  <p class="card-kicker">Trip Command Center</p>
+                  <h3>What HerVoyage is doing now</h3>
+                </div>
+                <div class="command-list" id="command-list"></div>
+              </article>
+
+              <article class="info-panel">
+                <div class="panel-heading">
+                  <p class="card-kicker">Escalation Timeline</p>
+                  <h3>Decision trace</h3>
+                </div>
+                <ul id="timeline-list" class="timeline-list"></ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="analysis-console" class="section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">Analysis Console</p>
+          <h2>Run the data pipeline, export dashboards, and review safety insights from one analysis workspace.</h2>
+        </div>
+
+        <div class="analysis-shell">
+          <article class="analysis-console-panel">
+            <div class="analysis-sidebar" aria-label="Analysis workflow">
+              <button type="button" class="analysis-tab is-active" data-analysis-view="dependencies">Install analysis stack</button>
+              <button type="button" class="analysis-tab" data-analysis-view="generate">Generate trip data</button>
+              <button type="button" class="analysis-tab" data-analysis-view="sql">Run SQL analysis</button>
+              <button type="button" class="analysis-tab" data-analysis-view="powerbi">Export for Power BI</button>
+              <button type="button" class="analysis-tab" data-analysis-view="voice">Evaluate voice auth</button>
+            </div>
+
+            <div class="analysis-workspace">
+              <div class="analysis-stage-header">
+                <div>
+                  <p class="card-kicker">Local Analytics Workflow</p>
+                  <h3 id="analysis-stage-title">Install analysis stack</h3>
+                </div>
+                <span id="analysis-stage-badge" class="chip">Step 1</span>
+              </div>
+
+              <p id="analysis-stage-copy" class="inline-note">
+                Prepare the lightweight analysis environment before generating synthetic trips, exports, and voice-auth metrics.
+              </p>
+
+              <div class="analysis-console-window">
+                <div class="analysis-console-top">
+                  <span>PowerShell</span>
+                  <button id="copy-analysis-command" type="button" class="secondary-btn analysis-copy-btn">Copy command</button>
+                </div>
+                <pre id="analysis-command" class="console-block"><code>cd "C:\Users\Khushi\OneDrive\Documents\New project\HerVoyage"
+python -m pip install -r requirements_analysis.txt</code></pre>
+              </div>
+
+              <div class="analysis-detail-grid">
+                <article class="analysis-card">
+                  <p class="card-kicker">Creates</p>
+                  <ul id="analysis-output-list" class="analysis-list">
+                    <li>Installs the lightweight analytics and plotting dependencies used by the new scripts.</li>
+                    <li>Keeps the analysis stack separate from the live product frontend.</li>
+                  </ul>
+                </article>
+
+                <article class="analysis-card">
+                  <p class="card-kicker">Business Purpose</p>
+                  <p id="analysis-stage-purpose" class="analysis-detail-copy">
+                    This stage prepares the local Python environment so the database generator, SQL analysis pack, Power BI exports, and offline GMM voice evaluation can all run reliably.
+                  </p>
+                </article>
+
+                <article class="analysis-card">
+                  <p class="card-kicker">Check After Run</p>
+                  <ul id="analysis-check-list" class="analysis-list">
+                    <li>Confirm `requirements_analysis.txt` installed without import errors.</li>
+                    <li>If `python` is missing, use your Anaconda Python path for the same command.</li>
+                  </ul>
+                </article>
+              </div>
+
+              <p id="analysis-copy-status" class="inline-note">
+                Commands here run locally in PowerShell from the HerVoyage folder.
+              </p>
+            </div>
+          </article>
+
+          <div class="analysis-query-grid">
+            <article class="info-panel">
+              <div class="panel-heading">
+                <p class="card-kicker">SQL Questions</p>
+                <h3>Business insights covered by the synthetic trip database</h3>
+              </div>
+              <div id="analysis-question-grid" class="analysis-question-grid"></div>
+            </article>
+
+            <article class="info-panel">
+              <div class="panel-heading">
+                <p class="card-kicker">Export Pack</p>
+                <h3>Files created for reporting and dashboards</h3>
+              </div>
+              <div id="analysis-export-grid" class="analysis-export-grid"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="stack" class="section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">Build Stack</p>
+          <h2>Sole-developed across backend logic, voice intelligence, and product interface.</h2>
+        </div>
+        <div class="stack-grid">
+          <article class="stack-card">
+            <h3>Backend infrastructure</h3>
+            <p>Python services orchestrate verification logic, state checks, alert escalation, and emergency audio capture.</p>
+            <ul>
+              <li>Twilio for SMS and call-based emergency delivery</li>
+              <li>Fallback logic for offline and incapacitated-user scenarios</li>
+              <li>Recorded SOS evidence flow for post-alert context</li>
+            </ul>
+          </article>
+          <article class="stack-card">
+            <h3>Location intelligence</h3>
+            <p>Geospatial modules validate travel intent against live behavior so unusual journey patterns are caught early.</p>
+            <ul>
+              <li>Geopy and Geocoder for coordinate and address handling</li>
+              <li>GraphHopper route existence and route-verification checks</li>
+              <li>Stationary-threshold and periodic check-in triggers</li>
+            </ul>
+          </article>
+          <article class="stack-card">
+            <h3>Voice recognition</h3>
+            <p>Notebook experiments show a path through speaker enrollment, denoising, and verification workflows using modern speech models.</p>
+            <ul>
+              <li>SpeechBrain speaker embedding enrollment</li>
+              <li>Wav2Vec2-based classification experiments</li>
+              <li>Noise reduction before authentication checks</li>
+            </ul>
+          </article>
+          <article class="stack-card">
+            <h3>Frontend experience</h3>
+            <p>React was used for the product-facing interface, focused on fast travel input, clarity during emergencies, and accessible status visibility.</p>
+            <ul>
+              <li>Clean travel setup flow</li>
+              <li>Readable risk states and next actions</li>
+              <li>Designed for trust under stress</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">Backend Setup</p>
+          <h2>Run the local backend before using voice enrollment or real SMS alerts.</h2>
+        </div>
+        <div class="stack-grid">
+          <article class="stack-card">
+            <h3>Step 1</h3>
+            <p>Open PowerShell in the backend folder:</p>
+            <pre><code>cd "C:\Users\Khushi\OneDrive\Documents\New project\HerVoyage\backend"</code></pre>
+          </article>
+          <article class="stack-card">
+            <h3>Step 2</h3>
+            <p>Create `backend/.env` from `.env.example` and put in your real Twilio auth token.</p>
+            <pre><code>TWILIO_ACCOUNT_SID=AC37965b7adf6eea30841c41fe571d0cb2
+TWILIO_AUTH_TOKEN=your_real_token
+TWILIO_FROM_NUMBER=+12185155312
+TWILIO_TO_NUMBER=+918971754654</code></pre>
+          </article>
+          <article class="stack-card">
+            <h3>Step 3</h3>
+            <p>Install the backend requirements:</p>
+            <pre><code>python -m pip install -r requirements.txt</code></pre>
+          </article>
+          <article class="stack-card">
+            <h3>Step 4</h3>
+            <p>Start the backend server:</p>
+            <pre><code>python app.py</code></pre>
+          </article>
+          <article class="stack-card">
+            <h3>Step 5</h3>
+            <p>Check the backend health route in your browser:</p>
+            <pre><code>http://127.0.0.1:5000/health</code></pre>
+          </article>
+          <article class="stack-card">
+            <h3>If Python Is Missing</h3>
+            <p>Use your Anaconda Python executable instead of `python`.</p>
+            <pre><code>"C:\Users\kuksh\anaconda3\python.exe" -m pip install -r requirements.txt
+"C:\Users\kuksh\anaconda3\python.exe" app.py</code></pre>
+          </article>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <div id="verification-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <p class="card-kicker">Check-In Required</p>
+      <h3 id="modal-title">Safety verification active</h3>
+      <p id="modal-copy" class="inline-note">Enter your code within 10 seconds and complete voice verification.</p>
+      <p id="modal-timer" class="inline-note">10 seconds remaining</p>
+      <button id="modal-focus-btn" type="button" class="primary-btn">Enter code now</button>
+    </div>
+  </div>
+
+  <audio id="alarm-audio" preload="auto" src="assets/alarm.wav"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
